@@ -67,7 +67,7 @@
 
 (defun rootp ()
   "Am I the root user?"
-  (equal "root" (uiop:getenv "USER")))
+  (equal "0" (uiop:run-program '("id" "-u") :output '(:string :stripped t))))
 
 (defun sh (&rest args)
   (if *dry-run*
