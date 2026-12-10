@@ -16,6 +16,8 @@ jobs:
           trusted-public-keys = cl-nix-lite.cachix.org-1:ab6+b0u2vxymMLcZ5DDqPKnxz0WObbMszmC+BDBHpFc= cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=
     - name: Configure Nix cache
       uses: DeterminateSystems/magic-nix-cache-action@main
+      with:
+        use-flakehub: false
     - run: nix flake check -L
 
   nocommit:
