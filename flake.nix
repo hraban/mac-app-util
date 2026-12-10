@@ -14,7 +14,7 @@
 
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     cl-nix-lite.url = "github:hraban/cl-nix-lite";
     flake-compat = {
       # Use my own fixed-output-derivation branch because I don’t want users to
